@@ -58,3 +58,6 @@ If there is green tick on recent deliveries tab the connection is sucessful
 
 <img width="388" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/db218c57-efcd-4289-90ec-d04edfe84049">
 
+
+6. Add the Jenkinsfile to root of the project directory in Github.
+
