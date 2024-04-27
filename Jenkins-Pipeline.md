@@ -67,21 +67,21 @@ An agent is a machine where pipeline stages are executed. It can be the Jenkins 
 
 A stage represents a distinct phase or step in the pipeline, such as build, test, or deploy.
 
-pipeline {
-    agent any
-    stages {
-        stage('Build') {
-            steps {
-                // Build steps go here
-            }
-        }
-        stage('Test') {
-            steps {
-                // Test steps go here
-            }
-        }
-    }
-}
+`_pipeline {_`
+    `_agent any_`
+    `_stages {_`
+        `_stage('Build') {_`
+            `_steps {_`
+                `_// Build steps go here_`
+            `_}_`
+        `_}_`
+        `_stage('Test') {_`
+            `_steps {_`
+                `_// Test steps go here_`
+            `_}_`
+        `_}_`
+    `_}_`
+`_}_`
 
 **# 4. Step:**
 
