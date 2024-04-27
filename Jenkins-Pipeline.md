@@ -56,12 +56,12 @@ A pipeline in Jenkins is a series of stages and steps that define the entire sof
 
 An agent is a machine where pipeline stages are executed. It can be the Jenkins master or a separate agent node.
 
-pipeline {
-    agent {
-        label 'linux' // Execute pipeline on a Linux agent
-    }
-    // Pipeline stages go here
-}
+> pipeline {
+>     agent {
+>         label 'linux' // Execute pipeline on a Linux agent
+>     }
+>     // Pipeline stages go here
+> }
 
 **# 3. Stage:**
 
