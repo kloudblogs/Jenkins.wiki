@@ -3,13 +3,13 @@ Architecture:
 <img width="689" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/9703c014-fb11-4d10-956d-174961d1f36f">
 
 
-**# What is Jenkins Pipeline ? **
+**# What is Jenkins Pipeline ?**
 
 A Jenkins pipeline is a way to define your software delivery process as code. It allows you to script your entire build, test, and deployment process in a single file called a Jenkinsfile. This file contains all the stages, steps, and conditions needed to automate your CI/CD pipeline.
 
 **# Why Jenkins Pipeline over Freestyle jobs for a few reasons ?**
 
-# # # **1. Code as Configuration: **
+**#  1. Code as Configuration: **
 
 With Jenkins pipeline, your CI/CD process is defined as code, making it easier to version-control, review, and collaborate on changes. It's like writing a script for your deployment process, which gives you more control and flexibility.
 
