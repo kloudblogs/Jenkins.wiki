@@ -14,3 +14,10 @@
 3. Also install another plugin Pipeline groovy lib. This is required for Pipeline 
 
 <img width="640" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/9f16fd98-42ae-452d-b0f2-308df5412c8d">
+
+4. Add a webhook in your repository . Follow https://github.com/kloudblogs/Jenkins/wiki/How-to-integrate-GitHub-repository-with-Jenkins-using-webhooks.
+
+5. In Jenkins under Build Triggers section select GitHub hook trigger for GITScm polling.
+
+<img width="905" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/aa93e24e-4a70-4235-b235-d57ec8b5a193">
+
