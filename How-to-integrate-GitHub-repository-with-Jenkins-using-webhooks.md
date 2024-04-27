@@ -28,7 +28,7 @@ The integration between GitHub and Jenkins using webhooks works by sending HTTP 
   pipeline. This starts the build process in Jenkins, which can include tasks such as cloning the repository, building the code, running tests, and 
   deploying artifacts.
 
-**## Steps: **
+**## Steps:**
 
 **# Install GitHub Plugin in Jenkins:**
 
