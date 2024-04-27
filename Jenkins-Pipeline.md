@@ -68,6 +68,8 @@ The parallel directive allows you to execute multiple tasks concurrently within 
 
 <img width="317" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/3e4f41e6-a3f0-43fe-8d93-854996f44df6">
 
+
+
 **# Required Plugin:**
 
 Pipeline groovy lib
