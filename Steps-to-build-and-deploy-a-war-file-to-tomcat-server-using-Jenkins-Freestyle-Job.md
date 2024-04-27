@@ -37,6 +37,8 @@
      Tomcat URL: Enter the URL of your Tomcat server (e.g., `http://host:8080`) .
 <img width="695" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/a14d69c9-dfeb-4d96-ad0e-f818112f504a">
 
+8. If you getting permission denied error make sure to provide the ec2_usre or ubuntu user of your tomcat server to the tomcat installation directory. In this case our user is ubuntu and installation directory is /opt/tomcat10, so use below command 
+   `sudo chown -R ubuntu:ubuntu /opt/tomcat10`
 
 Please subscribe to our Youtube Channel for videos on Cloud Computing, DevOps etc. 
 [KloudBlogs Youtube](https://www.youtube.com/channel/UC20BeSrJP2LOrrfKbvxN8dQ)
@@ -44,6 +46,4 @@ Please subscribe to our Youtube Channel for videos on Cloud Computing, DevOps et
 
 <img width="821" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/1f52603d-35d1-4444-b278-e623b67e8211">
 
-8. If you getting permission denied error make sure to provide the ec2_usre or ubuntu user of your tomcat server to the tomcat installation directory. In this case our user is ubuntu and installation directory is /opt/tomcat10, so use below command 
-   `sudo chown -R ubuntu:ubuntu /opt/tomcat10`
 
