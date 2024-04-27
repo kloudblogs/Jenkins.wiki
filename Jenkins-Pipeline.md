@@ -9,7 +9,7 @@ A Jenkins pipeline is a way to define your software delivery process as code. It
 
 **# Why Jenkins Pipeline over Freestyle jobs for a few reasons ?**
 
-**#  1. Code as Configuration: **
+****#  1. Code as Configuration: ****
 
 With Jenkins pipeline, your CI/CD process is defined as code, making it easier to version-control, review, and collaborate on changes. It's like writing a script for your deployment process, which gives you more control and flexibility.
 
