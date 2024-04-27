@@ -31,32 +31,43 @@ Jenkins pipeline allows you to treat your CI/CD process just like any other piec
 
 A pipeline in Jenkins is a series of stages and steps that define the entire software delivery process, from building and testing to deploying the application.
 
+<img width="274" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/92d56109-5add-4f79-bbc5-2a3c65261dfa">
 
 
 **# 2. Agent:**
 
 An agent is a machine where pipeline stages are executed. It can be the Jenkins master or a separate agent node.
 
+<img width="371" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/7c54c2ca-2ff8-49db-ba3f-a1719627ec0a">
 
 
 **# 3. Stage:**
 
 A stage represents a distinct phase or step in the pipeline, such as build, test, or deploy.
 
+<img width="294" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/d7a67824-02aa-48c1-a501-6d809f695068">
+
 
 **# 4. Step:**
 
 A step is a single task or action performed within a stage. Steps can include shell commands, script execution, or Jenkins plugin calls.
+
+<img width="301" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/f1eb6c0b-20c9-4930-b38a-0fd469492491">
 
 
 **# 5. Pipeline as Code (Jenkinsfile):**
 
 Pipeline as Code is the practice of defining your CI/CD pipeline in a script file, typically named Jenkinsfile, which is stored alongside your application code.
 
+<img width="287" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/f952c799-a672-4360-b30b-42b1b174eb65">
+
 
 **# 6. Parallel:**
 
 The parallel directive allows you to execute multiple tasks concurrently within a stage.
+
+<img width="317" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/3e4f41e6-a3f0-43fe-8d93-854996f44df6">
+
 
 
 
