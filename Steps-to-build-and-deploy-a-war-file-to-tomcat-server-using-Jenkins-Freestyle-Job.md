@@ -44,3 +44,6 @@ Please subscribe to our Youtube Channel for videos on Cloud Computing, DevOps et
 
 <img width="821" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/1f52603d-35d1-4444-b278-e623b67e8211">
 
+8. If you getting permission denied error make sure to provide the ec2_usre or ubuntu user of your tomcat server to the tomcat installation directory. In this case our user is ubuntu and installation directory is /opt/tomcat10, so use below command 
+   `sudo chown -R ubuntu:ubuntu /opt/tomcat10`
+
