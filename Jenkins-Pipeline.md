@@ -7,7 +7,7 @@
 
 A Jenkins pipeline is a way to define your software delivery process as code. It allows you to script your entire build, test, and deployment process in a single file called a Jenkinsfile. This file contains all the stages, steps, and conditions needed to automate your CI/CD pipeline.
 
-**# Why Jenkins Pipeline over Freestyle jobs for a few reasons ?**
+**# Why Jenkins Pipeline over Freestyle jobs ?**
 
 **# 1. Code as Configuration:**
 
