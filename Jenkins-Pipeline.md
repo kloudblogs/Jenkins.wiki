@@ -31,26 +31,27 @@ Jenkins pipeline allows you to treat your CI/CD process just like any other piec
 
 A pipeline in Jenkins is a series of stages and steps that define the entire software delivery process, from building and testing to deploying the application.
 
-`pipeline {`
-    `agent any`
-    `stages {`
-        `stage('Build') {`
-            `steps {`
-                `// Build steps go here`
-            `}`
-        `}`
-        `stage('Test') {`
-            `steps {`
-                `// Test steps go here`
-            `}`
-        `}`
-        `stage('Deploy') {`
-            `steps {`
-                `// Deployment steps go here`
-            `}`
-        `}`
-    `}`
-`}`
+`pipeline {
+    agent any
+    stages {
+        stage('Build') {
+            steps {
+                // Build steps go here
+            }
+        }
+        stage('Test') {
+            steps {
+                // Test steps go here
+            }
+        }
+        stage('Deploy') {
+            steps {
+                // Deployment steps go here
+            }
+        }
+    }
+}
+`
 
 **# 2. Agent:**
 
