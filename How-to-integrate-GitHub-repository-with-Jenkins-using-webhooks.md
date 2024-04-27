@@ -83,3 +83,8 @@ Click on your added webhook
 If there is green tick on recent deliveries tab the connection is sucessful
 <img width="884" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/d1a283d4-1747-4861-8d50-1085a7eaa6b2">
 
+In Jenkins server choose **GitHub hook trigger for GITScm polling** option.
+
+<img width="388" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/db218c57-efcd-4289-90ec-d04edfe84049">
+
+
