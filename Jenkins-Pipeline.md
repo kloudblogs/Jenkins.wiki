@@ -31,115 +31,32 @@ Jenkins pipeline allows you to treat your CI/CD process just like any other piec
 
 A pipeline in Jenkins is a series of stages and steps that define the entire software delivery process, from building and testing to deploying the application.
 
-`pipeline {
-    agent any
-    stages {
-        stage('Build') {
-            steps {
-                // Build steps go here
-            }
-        }
-        stage('Test') {
-            steps {
-                // Test steps go here
-            }
-        }
-        stage('Deploy') {
-            steps {
-                // Deployment steps go here
-            }
-        }
-    }
-}
-`
+
 
 **# 2. Agent:**
 
 An agent is a machine where pipeline stages are executed. It can be the Jenkins master or a separate agent node.
 
-> pipeline {
->     agent {
->         label 'linux' // Execute pipeline on a Linux agent
->     }
->     // Pipeline stages go here
-> }
+
 
 **# 3. Stage:**
 
 A stage represents a distinct phase or step in the pipeline, such as build, test, or deploy.
 
-`_pipeline {_`
-    `_agent any_`
-    `_stages {_`
-        `_stage('Build') {_`
-            `_steps {_`
-                `_// Build steps go here_`
-            `_}_`
-        `_}_`
-        `_stage('Test') {_`
-            `_steps {_`
-                `_// Test steps go here_`
-            `_}_`
-        `_}_`
-    `_}_`
-`_}_`
 
 **# 4. Step:**
 
 A step is a single task or action performed within a stage. Steps can include shell commands, script execution, or Jenkins plugin calls.
-pipeline {
-    agent any
-    stages {
-        stage('Build') {
-            steps {
-                sh 'mvn clean install' // Build the project using Maven
-            }
-        }
-    }
-}
+
 
 **# 5. Pipeline as Code (Jenkinsfile):**
 
 Pipeline as Code is the practice of defining your CI/CD pipeline in a script file, typically named Jenkinsfile, which is stored alongside your application code.
 
-// Jenkinsfile
-pipeline {
-    agent any
-    stages {
-        stage('Build') {
-            steps {
-                // Build steps go here
-            }
-        }
-        stage('Test') {
-            steps {
-                // Test steps go here
-            }
-        }
-    }
-}
 
 **# 6. Parallel:**
 
 The parallel directive allows you to execute multiple tasks concurrently within a stage.
 
-pipeline {
-    agent any
-    stages {
-        stage('Parallel Tests') {
-            parallel {
-                stage('Test A') {
-                    steps {
-                        // Test A steps go here
-                    }
-                }
-                stage('Test B') {
-                    steps {
-                        // Test B steps go here
-                    }
-                }
-            }
-        }
-    }
-}
+
 
