@@ -1,7 +1,8 @@
 **# Architecture:**
 
 <img width="689" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/9703c014-fb11-4d10-956d-174961d1f36f">
-_  pic: https://www.jenkins.io_
+
+     pic: https://www.jenkins.io
 
 **# What is Jenkins Pipeline ?**
 
