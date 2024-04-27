@@ -8,26 +8,26 @@
 1. Make sure that your Jenkins and Tomcat servers are running.
 2. Install **Deploy to container** plugin in the Jenkins.
 3. Install **Git and Credentials** Plugin in Jenkins.
-4. Configure Jenkins Credentials:
+4. **Configure Jenkins Credentials**:
      Go to Jenkins dashboard -> Manage Jenkins -> Manage Credentials.
      Click on "Global credentials (unrestricted)" -> Add Credentials.
      Choose the appropriate credential type (e.g., Username with password) and provide the credentials required to access your Tomcat server.
      Save the credentials.
-5. Create Jenkins Freestyle Job:
+5. **Create Jenkins Freestyle Job**:
      Click on "New Item" on the Jenkins dashboard.
      Enter a name for your job (e.g., "Deploy to Tomcat") and select "Freestyle project".
      Click "OK" to create the job.
-6. Configure Source Code Management:
+6. **Configure Source Code Management**:
      In the job configuration, under "Source Code Management", select "Git".
      Provide the URL of your GitHub repository (https://github.com/kloudblogs/Hello-World.git).
      Specify the branch to build (main).
-6. Configure Build Steps:
+6. **Configure Build Steps**:
      Add a build step to build your Java project and generate the WAR file. As our pom.xml inside a sub directory provide maven goals as below
      `-f spring-boot-hello-world/pom.xml clean install`
     
 <img width="656" alt="image" src="https://github.com/kloudblogs/Jenkins/assets/166325087/f21ebe7d-a16f-457f-be41-e3204b98517c">
 
-7. Add Post-Build Action to Deploy to Tomcat:
+7. **Add Post-Build Action to Deploy to Tomcat**:
      Scroll down to the "Post-build Actions" section.
      Click on "Add post-build action" and select "Deploy war/ear to a container".
      WAR/EAR files: **/*.war.
